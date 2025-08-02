@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Super Recharge Offer</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff8f0;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    .container {
+      max-width: 500px;
+      margin: auto;
+      padding: 20px;
+    }
+    img {
+      width: 100%;
+      border-radius: 12px;
+    }
+    h1 {
+      color: #d72638;
+      font-size: 28px;
+    }
+    p {
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+    .pay-button {
+      background: #ff595e;
+      color: white;
+      padding: 15px 30px;
+      font-size: 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .pay-button:hover {
+      background: #ff2e33;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🔥 Super Recharge Offer</h1>
+    <img src="https://cdn.shopify.com/s/files/1/0661/9630/7113/files/phonepe1.webp" alt="Recharge Offer" />
+    <p>Recharge now and get up to ₹200 cashback instantly.<br>Limited time offer!</p>
+    <button class="pay-button" onclick="window.location.href='https://YOUR-PAYMENT-LINK-HERE.com'">Recharge Now</button>
+  </div>
+</body>
+</html>
